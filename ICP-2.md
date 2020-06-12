@@ -34,6 +34,7 @@
 
 ![](https://github.com/MohitSriram/BDP/blob/master/ICP-2/Documentation/4.PNG)
 
-### Bonous
+### Bonus Question
 
+![](https://github.com/MohitSriram/BDP/blob/master/ICP-2/Documentation/Capture.PNG)
 
