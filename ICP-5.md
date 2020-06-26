@@ -50,8 +50,11 @@ In this we load the data into mysql and then it is imported into hive.
 ### Creating a table named shakespeare in sql and Loading the data present in all-shakespeare.txt in to table shakespeare
 ![](https://github.com/MohitSriram/BDP/blob/master/ICP-5/Documentation/3.1.PNG)
 
+### Importing data present in mysql table to hive table and Applying Statistics query on shakespeare table (hive):
 ![](https://github.com/MohitSriram/BDP/blob/master/ICP-5/Documentation/3.2.PNG)
 
+### Applying Word count query on Shakespeare table(hive):
 ![](https://github.com/MohitSriram/BDP/blob/master/ICP-5/Documentation/3.3.PNG)
 
+### Applying pattern query on shakespeare(hive):
 ![](https://github.com/MohitSriram/BDP/blob/master/ICP-5/Documentation/3.4.PNG)
