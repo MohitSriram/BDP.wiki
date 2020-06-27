@@ -11,6 +11,8 @@ Solris highly reliable, scalable and fault tolerant, providing distributed index
 ## Terminal:
 ![](https://github.com/MohitSriram/BDP/blob/master/ICP-6/Documentation/1.PNG)
 
+## Schema.xml File: 
+![](https://github.com/MohitSriram/BDP/blob/master/ICP-6/Documentation/Capture.PNG)
 ## Queries on Film Dataset:
 
 ### Displaying rows where the movies are directed by lee sang il
