@@ -8,7 +8,7 @@ Implement MapReduce algorithm to perform analysis on YouTube dataset. Like
 
 ## Dataset Description:
 
-Column 1: Videoidof11characters.
+Column 1: Video id of 11 characters.
 
 Column 2: Uploader of the video.
 
@@ -32,5 +32,26 @@ Column 10: Related video ids with the uploaded video.
 
 Firstly, we download the dataset from [Youtubedata.txt](https://umkc.box.com/s/oiagnrbmolxzc0tdkjw5jxbcfecis0un) given store in hadoop we create a new directory Youtube/Input and put the youtubedata.txt.
 
-The challenge for this dataset involves mapping the categories to each video in the mapping stage then reducing them into a sum of videos in each category in the reduce stage and maintaining a list of the top 5 categories with the most videos.
+![](https://github.com/MohitSriram/BDP/blob/master/Lab-1/Documantation/1.PNG)
+
+### We have two stages, mapping stage then reducing them into a sum of videos in each category in the reduce stage and for this we maintain a list of the top 5 categories with the most videos.
+
+### In the mapper we assign the video category as the key value. Some of the challenges are in case we have nil or incomplete. And we have the reduced phase where the we it have to count videos with the same category. Once the execution was finished, we add it to the array. And the code we have below:
+
+![](https://github.com/MohitSriram/BDP/blob/master/Lab-1/Documantation/8.PNG) 
+
+### Terminal
+
+![](https://github.com/MohitSriram/BDP/blob/master/Lab-1/Documantation/2.PNG)
+
+### Output:
+
+![](https://github.com/MohitSriram/BDP/blob/master/Lab-1/Documantation/3.PNG)
+
+### HUE
+
+![](https://github.com/MohitSriram/BDP/blob/master/Lab-1/Documantation/4.PNG)
+
+
+
 
