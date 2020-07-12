@@ -6,6 +6,13 @@
 
 ### This task is about sorting the based on key value pairs. the input consists of Animal,typeOfAnimal, Animal name. Sorting and reduction takesplace and output will look like animal, typeOfAnimal, array of animal names related to type of animal.
 
+### Process:
+Install scala plugin in intellij.
+
+Create a scala project and built.sdt add the library dependecies of spark.
+
+Now add a scala class of type object. Initial setup will be completed by following these steps.
+
 ## Task-1:
 
 ### Code:
