@@ -1,39 +1,93 @@
-![](https://github.com/MohitSriram/BDP/blob/master/ICP-12/Documantation/1.JPG)
+# BigDataProgramming-Spark-ICP5
 
-![](https://github.com/MohitSriram/BDP/blob/master/ICP-12/Documantation/2.JPG)
+## Introduction
+This ICP is about Graphx and Graphframes
 
-![](https://github.com/MohitSriram/BDP/blob/master/ICP-12/Documantation/3.JPG)
+## Part –1:
 
-![](https://github.com/MohitSriram/BDP/blob/master/ICP-12/Documantation/4.JPG)
+1.Import the dataset as a csv file and create data framesdirectly on importthan create graph out of the data frame created.
 
-![](https://github.com/MohitSriram/BDP/blob/master/ICP-12/Documantation/5.JPG)
+2.Concatenate chunks into list & convert to DataFrame
 
-![](https://github.com/MohitSriram/BDP/blob/master/ICP-12/Documantation/6.JPG)
+3.Remove duplicates
 
-![](https://github.com/MohitSriram/BDP/blob/master/ICP-12/Documantation/7.JPG)
+4.Name Columns
 
-![](https://github.com/MohitSriram/BDP/blob/master/ICP-12/Documantation/8.JPG)
+5.Output DataFrame
 
-![](https://github.com/MohitSriram/BDP/blob/master/ICP-12/Documantation/9.JPG)
+6.Create vertices
 
-![](https://github.com/MohitSriram/BDP/blob/master/ICP-12/Documantation/10.JPG)
+7.Show some vertices
 
-![](https://github.com/MohitSriram/BDP/blob/master/ICP-12/Documantation/11.JPG)
+8.Show some edges
 
-![](https://github.com/MohitSriram/BDP/blob/master/ICP-12/Documantation/12.JPG)
+9.Vertex in-Degree
 
-![](https://github.com/MohitSriram/BDP/blob/master/ICP-12/Documantation/13.JPG)
+10.Vertex out-Degree
 
-![](https://github.com/MohitSriram/BDP/blob/master/ICP-12/Documantation/14.JPG)
+11.Apply the motif findings.
 
-![](https://github.com/MohitSriram/BDP/blob/master/ICP-12/Documantation/15.JPG)
+12.Apply Stateful Queries.
 
-![](https://github.com/MohitSriram/BDP/blob/master/ICP-12/Documantation/16.JPG)
+13.Subgraphs with a condition.
 
-![](https://github.com/MohitSriram/BDP/blob/master/ICP-12/Documantation/17.JPG)
+## Bonus
 
-![](https://github.com/MohitSriram/BDP/blob/master/ICP-12/Documantation/18.JPG)
+1.Vertex degree
 
-![](https://github.com/MohitSriram/BDP/blob/master/ICP-12/Documantation/19.JPG)
+2.What are the most common destinations in the dataset from location to location?
 
-![](https://github.com/MohitSriram/BDP/blob/master/ICP-12/Documantation/20.JPG)
+3.What is the station with the highest ratio of in degrees but fewest out degrees. As in, what station acts as almost a pure trip sink. A station where trips end at but rarely start from.
+
+4.Save graphs generated to a file
+
+## Code:
+![](https://github.com/MohitSriram/BDP/blob/master/ICP-12/Documantation/1.PNG)
+
+![](https://github.com/MohitSriram/BDP/blob/master/ICP-12/Documantation/2.PNG)
+
+![](https://github.com/MohitSriram/BDP/blob/master/ICP-12/Documantation/3.PNG)
+
+![](https://github.com/MohitSriram/BDP/blob/master/ICP-12/Documantation/4.PNG)
+
+![](https://github.com/MohitSriram/BDP/blob/master/ICP-12/Documantation/5.PNG)
+
+## Output:
+
+### Dataframe schema:
+![](https://github.com/MohitSriram/BDP/blob/master/ICP-12/Documantation/6.PNG)
+
+### Removing Duplicate values:
+![](https://github.com/MohitSriram/BDP/blob/master/ICP-12/Documantation/7.PNG)
+
+### Concatenation:
+![](https://github.com/MohitSriram/BDP/blob/master/ICP-12/Documantation/8.PNG)
+
+### Vertices:
+![](https://github.com/MohitSriram/BDP/blob/master/ICP-12/Documantation/9.PNG)
+
+### Edges:
+![](https://github.com/MohitSriram/BDP/blob/master/ICP-12/Documantation/10.PNG)
+
+### InDegree and outDegree:
+![](https://github.com/MohitSriram/BDP/blob/master/ICP-12/Documantation/11.PNG)
+
+### Motif Findings:
+![](https://github.com/MohitSriram/BDP/blob/master/ICP-12/Documantation/12.PNG)
+
+### Stateful Queries:
+![](https://github.com/MohitSriram/BDP/blob/master/ICP-12/Documantation/13.PNG)
+
+### Sub Graph:
+![](https://github.com/MohitSriram/BDP/blob/master/ICP-12/Documantation/14.PNG)
+
+## Bonous:
+
+### Vertex Degree:
+![](https://github.com/MohitSriram/BDP/blob/master/ICP-12/Documantation/15.PNG)
+
+### Most common Destination:
+![](https://github.com/MohitSriram/BDP/blob/master/ICP-12/Documantation/16.PNG)
+
+### Station with Highest Indegree ratio and few OutDegree ratio:
+![](https://github.com/MohitSriram/BDP/blob/master/ICP-12/Documantation/17.PNG)
